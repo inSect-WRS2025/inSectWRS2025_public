@@ -1,0 +1,33 @@
+repositories:
+  wrs_ws/src/choreonoid:
+    type: git
+    url: git@github.com:choreonoid/choreonoid.git
+    version: master
+  wrs_ws/src/choreonoid_ros:
+    type: git
+    url: git@github.com:choreonoid/choreonoid_ros.git
+    version: master
+  wrs_ws/src/choreonoid_ros2_mobile_robot_tutorial:
+    type: git
+    url: git@github.com:choreonoid/choreonoid_ros2_mobile_robot_tutorial.git
+    version: main
+  wrs_ws/src/choreonoid/ext/WRS-Pre-2024:
+    type: git
+    url: git@github.com:wrs-frei-simulation/WRS-Pre-2024.git
+    version: main
+  wrs_ws/src/choreonoid/ext/WRS-2025:
+    type: git
+    url: git@github.com:wrs-frei-simulation/WRS-2025.git
+    version: main
+  wrs_ws/src/choreonoid/ext/hairo-world-plugin:
+    type: git
+    url: git@github.com:inSect-WRS2025/hairo-world-plugin.git
+    version: main
+  wrs_ws/src/choreonoid_ros2_sample_drone_tutorial:
+    type: git
+    url: git@github.com:inSect-WRS2025/choreonoid_ros2_sample_drone_tutorial.git
+    version: dev/toraji
+  wrs_ws/src/choreonoid_joy2.git:
+    type: git
+    url: git@github.com:k38-suzuki/choreonoid_joy2.git
+    version: main
